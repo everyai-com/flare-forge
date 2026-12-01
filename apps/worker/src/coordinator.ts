@@ -17,7 +17,6 @@ import { bucketReadCache, cacheArtifacts, ISOLATE_READ_CACHE, tieredReadCache } 
 import {
   declare as coreDeclare,
   ensureIndexSchema,
-  EMBED_MODEL,
   getMeta,
   heartbeat as coreHeartbeat,
   hydrate as coreHydrate,
