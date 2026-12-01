@@ -88,7 +88,7 @@ export function trainDepsFromEnv(env: WorkerEnv, opts: { launch?: boolean } = {}
           await wf.create({ id: trainInstanceId(repo, key), params: { repo } });
         }
       : null,
-    ai: env.AI ?? null,
+    ai: null,
     gatewayId: env.AI_GATEWAY_ID,
     // Rebuilt lanes reuse fork objects from the last build (R2).
     objectCache: env.CACHE ? bucketObjectCache(env.CACHE) : null,
