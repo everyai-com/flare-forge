@@ -6,9 +6,6 @@
   "compatibility_flags": [
     "nodejs_compat"
   ],
-  "ai": {
-    "binding": "AI"
-  },
   "artifacts": [
     {
       "binding": "ARTIFACTS",
@@ -210,9 +207,6 @@
         "namespace": "flare-forge-preview"
       }
     ],
-    "ai": {
-      "binding": "AI"
-    },
     "workflows": [
       {
         "name": "flare-forge-train-preview",
