@@ -457,7 +457,10 @@ unrelated package).
 Artifacts mirror is `everyai-com-flare-actions`; its trunk follows
 GitHub `main` on every push. Agents changing this repo coordinate
 through Forge and still land through GitHub PRs + CI (GitHub stays the
-source of truth until the GitHub bridge ships; see the status board):
+source of truth until the GitHub bridge ships; see the status board).
+This section wins where the generated Flare Forge block at the end of this
+file differs: here you land through a GitHub PR, and you don't claim a fork
+or push to one. The steps:
 
 1. `whats_happening {repo: "everyai-com-flare-actions", paths}` before
    touching files, especially the hot shared ones
@@ -552,6 +555,10 @@ does the same.
 - For Cloudflare API access, agents/CI should use a least-privilege token:
   per-Worker Editor role on the Worker plus D1/Queues edit — never
   account-wide credentials.
+
+> `forge init` generates the block below for repos that land through trains.
+> In this repo, follow "Dogfooding: coordination mode" above instead: skip
+> steps 3 to 5 and land through a GitHub PR.
 
 <!-- flare-forge:start -->
 ## Flare Forge (how agents change this repo)
